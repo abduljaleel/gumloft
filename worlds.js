@@ -2,9 +2,9 @@
 // Leave href empty until the public destination has been verified.
 const worlds = [
   { name: 'Dunes', art: 'dunes.webp', x: 71.7, y: 33,
-    summary: 'Explore the Dune novels, the films and the stories still waiting for the big screen.',
-    note: 'Beyond the desert lies a film archive in the making. Dunes pairs the novels with their screen adaptations and imagines poster campaigns for books that haven’t made it to the cinema.',
-    href: '', label: 'Dunes is coming soon. This illustration is a first look.' },
+    summary: 'Explore the Dune films and 23 novels, with original posters and 21 imagined film campaigns.',
+    note: 'What would a film of God Emperor of Dune look like? Browse original posters for 21 imagined films, then trace the stories from the books to the screen.',
+    href: 'https://abduljaleel.xyz/dunes/', label: 'Explore Dunes' },
   { name: 'Wirelark', art: 'wirelark.webp', x: 54.05, y: 48.5,
     summary: 'Catch up on global AI news with a daily briefing, a world map and an archive.',
     note: 'Tune in to the day’s AI stories from around the world. Follow a story back to its source, or explore the map to see what’s happening in a particular country.',

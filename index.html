@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Gumloft — Dunes, Wirelark &amp; Keno</title>
-<meta name="description" content="Explore Dune on screen and in print, catch up on global AI news, and meet Australian wildlife through short stories. Three worlds share one landscape at Gumloft.">
+<title>Gumloft — The Breaker, Dunes, Wirelark &amp; Keno</title>
+<meta name="description" content="Discover The Breaker, an original short from Playback Films. Explore Dune on screen and in print, global AI news and illustrated Australian wildlife stories.">
 <meta name="theme-color" content="#fcf5e8">
 <link rel="icon" href="mark.svg" type="image/svg+xml">
 <link rel="preload" as="image" href="day.webp">
-<link rel="stylesheet" href="site.css">
-<script src="worlds.js?v=2" defer></script>
+<link rel="stylesheet" href="site.css?v=3">
+<script src="worlds.js?v=3" defer></script>
 </head>
 <body id="top">
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
@@ -32,11 +32,15 @@
     <a href="#worlds">Worlds</a><button type="button" id="about">About</button>
     <button id="theme" type="button" aria-label="Night mode" aria-pressed="false" title="Switch to night"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
   </nav>
-  <div class="intro wrap">
-    <h1>Gumloft<span>.</span></h1>
-    <p>AI news, desert cinema and stories from the Australian bush, all under one sky.</p>
-    <a class="pill" href="#worlds">Explore worlds <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-  </div>
+  <section class="feature" aria-labelledby="film-title">
+    <img class="poster" src="the-breaker.webp" width="1024" height="1536" fetchpriority="high" alt="The Breaker: Soren stands before a flame-shaped opening in a vast obsidian vault.">
+    <div class="film-copy">
+      <div class="eyebrow"><svg aria-hidden="true" viewBox="0 0 24 24" class="icon"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M6 4v16M18 4v16M2 9h4m-4 6h4m12-6h4m-4 6h4"/></svg>Short film <span>·</span> 90 sec</div>
+      <h1 id="film-title">The Breaker</h1>
+      <p>He came to switch off the last machine. It asked only to be allowed to remember.</p>
+      <a class="pill" id="enlarge" href="the-breaker.webp" aria-haspopup="dialog">View poster <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></a>
+    </div>
+  </section>
 </header>
 <main class="wrap" id="worlds">
   <div class="sectionhead"><h2>Choose a world</h2><button id="shuffle" type="button"><svg class="icon" aria-hidden="true"><use href="#dice"/></svg>Surprise me</button></div>
@@ -45,5 +49,9 @@
 </main>
 <footer class="wrap"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>Gumloft</a><a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#down"/></svg></a></footer>
 <dialog aria-labelledby="story-title"><button type="button" id="dismiss" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button><div id="story"></div></dialog>
+<dialog id="lightbox" aria-label="The Breaker film poster">
+  <form method="dialog"><button type="submit" aria-label="Close poster" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button></form>
+  <img src="the-breaker.webp" width="1024" height="1536" alt="The Breaker. A Playback Films short. A canyon glows inside a golden flame above Soren and his matchstick reflection.">
+</dialog>
 </body>
 </html>

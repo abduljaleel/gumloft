@@ -15,7 +15,7 @@ const worlds = [
     href: 'https://keno.gumloft.cc/', label: 'Explore Keno' }
 ];
 const find = id => document.getElementById(id);
-const modal = document.querySelector('dialog');
+const modal = find('dismiss').closest('dialog');
 const arrow = '<svg aria-hidden="true" class="icon"><use href="#arrow"/></svg>';
 const theme = find('theme');
 function setNight(enabled) {
@@ -82,3 +82,11 @@ find('shuffle').onclick = () => {
   last = pool[Math.floor(Math.random() * pool.length)] ?? 0;
   show(worlds[last]);
 };
+
+const poster = find('lightbox');
+find('enlarge').onclick = event => {
+  if (!poster.showModal || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+  event.preventDefault();
+  poster.showModal();
+};
+poster.onclick = event => { if (event.target === poster) poster.close(); };

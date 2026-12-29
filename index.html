@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gumloft — Dunes, Wirelark &amp; Keno</title>
+<meta name="description" content="Explore Dune on screen and in print, catch up on global AI news, and meet Australian wildlife through short stories. Three worlds share one landscape at Gumloft.">
+<meta name="theme-color" content="#fcf5e8">
+<link rel="icon" href="mark.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="day.webp">
+<link rel="stylesheet" href="site.css">
+<script src="worlds.js" defer></script>
+</head>
+<body id="top">
+<svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M5 5h14v14"/></symbol>
+<symbol id="down" viewBox="0 0 24 24"><path d="M12 3v18m-7-7 7 7 7-7"/></symbol>
+<symbol id="moon" viewBox="0 0 24 24"><path d="M21 14A9 9 0 0 1 10 3a9.2 9.2 0 1 0 11 11Z"/><path d="M17 3v5m-2.5-2.5h5"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.7"/><path d="M12 1v2m0 18v2M1 12h2m18 0h2M4.2 4.2l1.5 1.5m12.6 12.6 1.5 1.5M4.2 19.8l1.5-1.5M18.3 5.7l1.5-1.5"/></symbol>
+<symbol id="dice" viewBox="0 0 24 24"><g transform="rotate(-14 12 12)"><rect x="3.5" y="3.5" width="17" height="17" rx="4"/><path stroke-width="3" d="M8 8h.01M16 8h.01M12 12h.01M8 16h.01M16 16h.01"/></g></symbol>
+<symbol id="close" viewBox="0 0 24 24"><path d="M5 5l14 14M5 19 19 5"/></symbol>
+<symbol id="mark" viewBox="0 0 64 64"><circle cx="45" cy="18" r="9" fill="#ed7243"/><path fill="currentColor" d="M4 51 27 9l24 42H32l-5-10-5 10H4Zm12-7h4l7-14 8 14h4L27 22ZM42 33l10-1 9 19h-6Z"/></symbol>
+</defs></svg>
+<header class="cover" aria-label="Gumloft landscape">
+  <div class="art">
+    <img class="day" src="day.webp" width="2880" height="1180" alt="A desert planet rises over a radio tower and a cabin by a lake. A koala looks out from a gum tree.">
+    <img class="night" src="night.webp" width="2880" height="1180" alt="">
+    <div id="pins"></div>
+  </div>
+  <nav class="wrap" aria-label="Main">
+    <a class="brand" href="#top"><svg aria-hidden="true"><use href="#mark"/></svg>Gumloft</a>
+    <a href="#worlds">Worlds</a><button type="button" id="about">About</button>
+    <button id="theme" type="button" aria-label="Night mode" aria-pressed="false" title="Switch to night"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg></button>
+  </nav>
+  <div class="intro wrap">
+    <h1>Gumloft<span>.</span></h1>
+    <p>AI news, desert cinema and stories from the Australian bush, all under one sky.</p>
+    <a class="pill" href="#worlds">Explore worlds <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+  </div>
+</header>
+<main class="wrap" id="worlds">
+  <div class="sectionhead"><h2>Choose a world</h2><button id="shuffle" type="button"><svg class="icon" aria-hidden="true"><use href="#dice"/></svg>Surprise me</button></div>
+  <div class="grid" id="directory"></div>
+  <noscript><p>Visit <a href="http://wirelark.gumloft.cc/">Wirelark</a> for AI news or <a href="https://keno.gumloft.cc/">Keno</a> for Australian wildlife stories. Dunes is coming soon.</p></noscript>
+</main>
+<footer class="wrap"><a href="#top" class="brand"><svg aria-hidden="true"><use href="#mark"/></svg>Gumloft</a><a href="#top">Back to top <svg class="icon up" aria-hidden="true"><use href="#down"/></svg></a></footer>
+<dialog aria-labelledby="story-title"><button type="button" id="dismiss" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button><div id="story"></div></dialog>
+</body>
+</html>

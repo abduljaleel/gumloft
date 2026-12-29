@@ -4,7 +4,7 @@ const worlds = [
   { name: 'Dunes', art: 'dunes.webp', x: 71.7, y: 33,
     summary: 'Explore the Dune films and 23 novels, with original posters and 21 imagined film campaigns.',
     note: 'What would a film of God Emperor of Dune look like? Browse original posters for 21 imagined films, then trace the stories from the books to the screen.',
-    href: 'https://abduljaleel.xyz/dunes/', label: 'Explore Dunes' },
+    href: 'https://dunes.gumloft.cc/', label: 'Explore Dunes' },
   { name: 'Wirelark', art: 'wirelark.webp', x: 54.05, y: 48.5,
     summary: 'Catch up on global AI news with a daily briefing, a world map and an archive.',
     note: 'Tune in to the day’s AI stories from around the world. Follow a story back to its source, or explore the map to see what’s happening in a particular country.',

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 180">
+ <title>Superb fairywren on a trail marker</title>
+ <ellipse cx="66" cy="174" rx="54" ry="4" fill="#132923" opacity=".26"/>
+ <path fill="#4c3227" d="M59 83h18l2 91H59z"/><path fill="#ad6439" d="M62 88h11l1 85H62z"/><path fill="#69402e" d="M63 150h9l-5 4-2 14z"/>
+ <g transform="rotate(-3 72 115)">
+  <path fill="#492f25" d="M9 102h116l28 22-27 26H9z"/>
+  <path fill="#ffda87" d="M7 98h117l26 22-26 24H7z"/>
+  <path fill="#b3552c" d="M10 101h113l23 19-23 21H10z"/>
+  <path fill="#8f3c21" d="m12 133 46-2-26 4h-20zm45-27 44-1-12 3zm38 32 30-5-5 5z"/>
+  <path d="M87 121h41m-13-12 14 12-14 12" stroke="#fff6d2" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+ </g>
+ <g transform="translate(13 1)">
+  <path d="m48 78 2 17-11 4m30-19-1 14-9 4m-9-3 5 3m13-4 4 3" fill="none" stroke="#362628" stroke-width="3.4" stroke-linecap="round"/>
+  <path fill="#112739" d="M79 68Q97 45 115 4q8-7 8 7l-4 12q14-18 12-2-9 37-41 56z"/>
+  <path fill="#0e77b7" d="M82 68q21-29 34-62 9-4-1 20L91 69q21-22 34-51-8 36-35 54z"/>
+  <path fill="#54d3f0" d="m97 48 20-40q2 8-20 40"/>
+  <path fill="#102337" d="M17 44C13 20 48 4 67 28Q76 40 77 48L103 74Q83 99 42 88 16 80 17 44Z"/>
+  <path fill="#ffe7b0" d="M23 58Q40 70 60 51L93 80Q43 107 23 58"/>
+  <path fill="#fff7de" d="M24 60Q43 72 58 59L73 83Q37 90 24 60"/>
+  <path fill="#178cdb" d="M17 42C18 14 64 6 76 43 48 26 33 31 17 42Z"/>
+  <path fill="#62e1fa" d="M23 31Q43 7 66 30 47 20 23 31m4 14q15 9 43-5-26 30-43 5"/>
+  <path fill="#0964bb" d="M30 50q15 6 38-9-22 24-38 9"/>
+  <path fill="#112235" d="m24 37-23 5 24 5z"/><circle cx="33" cy="38" r="7" fill="#090f1d"/><circle cx="31" cy="36" r="2.4" fill="white"/>
+  <path fill="#303344" d="M54 57Q59 33 81 50L107 77Q57 81 54 57"/>
+  <path fill="#b57c54" d="M58 54Q75 36 96 69L72 56l20 16Q70 70 58 54"/>
+  <path fill="#229ee7" d="M53 59Q48 36 77 43L87 53Q64 41 65 64z"/>
+ </g>
+</svg>

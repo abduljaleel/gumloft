@@ -12,7 +12,11 @@ const worlds = [
   { name: 'Keno', art: 'keno.webp', x: 87.6, y: 69.8,
     summary: 'Meet Australian wildlife through illustrated short stories and original quotes.',
     note: 'Start with a quote and read the story behind it. Each illustrated encounter leads to a real Australian animal and sources about its conservation.',
-    href: 'https://keno.gumloft.cc/', label: 'Explore Keno' }
+    href: 'https://keno.gumloft.cc/', label: 'Explore Keno' },
+  { name: 'Wanderwren', art: 'wanderwren.webp', x: 59.6, y: 88.5,
+    summary: 'Find Australian places worth a detour, with illustrated field notes, a map and walks you can save.',
+    note: 'Look for a platypus in Burnie, walk through rainforest to Depot Beach or follow the story of a shipwreck in Geraldton. Save your favourite stops to plan a trip.',
+    href: 'https://wanderwren.gumloft.cc/', label: 'Open the field guide' }
 ];
 const find = id => document.getElementById(id);
 const modal = find('dismiss').closest('dialog');
@@ -34,7 +38,7 @@ theme.onclick = () => {
 function show(world) {
   const photo = world ? world.art : (document.documentElement.hasAttribute('data-night') ? 'night.webp' : 'day.webp');
   const title = world ? world.name : 'About Gumloft';
-  const text = world ? world.note : 'Gumloft is a collection of independent projects. The planet marks Dunes, the radio tower carries Wirelark’s news, and the gum tree is home to Keno. Pick a marker to explore the landscape, or switch to night to see it under the stars.';
+  const text = world ? world.note : 'Gumloft is a collection of independent projects. The planet marks Dunes, the radio tower carries Wirelark’s news, the gum tree is home to Keno and a blue fairywren points the way to Wanderwren. Pick a marker to explore the landscape, or switch to night to see it under the stars.';
   let action = '<div class="choices"></div>';
   if (world) action = world.href ? `<a class="pill" href="${world.href}">${world.label} ${arrow}</a>` : `<small>${world.label}</small>`;
   find('story').innerHTML = `<img src="${photo}" alt=""><section><h2 id="story-title">${title}</h2><p>${text}</p>${action}</section>`;

@@ -43,7 +43,7 @@ h2{font-size:clamp(40px,3.8vw,60px);letter-spacing:-.055em}
 #shuffle{padding:10px 18px;font-size:14px;border:1px solid var(--line);border-radius:28px;gap:9px}
 #shuffle svg{transition:transform .35s}
 #shuffle:hover svg{transform:rotate(85deg)}
-.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:44px clamp(18px,2vw,34px)}
+.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:44px clamp(18px,2vw,34px)}
 .world{display:block;text-align:left;align-self:start;border-radius:18px;width:100%}
 .thumb{position:relative;display:block;overflow:hidden;aspect-ratio:2;border-radius:18px;background:var(--line)}
 .thumb img,#story img{display:block;width:100%;height:auto;transition:transform .48s ease}
@@ -115,3 +115,13 @@ h1{font-size:4.25vw;letter-spacing:-.059em;line-height:1;margin:1.05vw 0 .95vw -
  #enlarge{padding:12px 17px;font-size:clamp(14px,3vw,16px)}
 }
 @media(max-width:360px){.feature{width:91%;gap:4%}.eyebrow{letter-spacing:.04em}.film-copy p{font-size:13px;margin-bottom:12px}#enlarge{padding:12px 14px;font-size:13px}h1{margin-top:8px;margin-bottom:9px}}
+
+/* The trail to Wanderwren starts on the near bank. */
+.art>.trail{inset:68.5% auto auto 56.4%;width:10.926%;height:30%;pointer-events:none;transition:filter .55s}
+[data-night] .trail{filter:brightness(.85) drop-shadow(0 0 5px #ffcd7444)}
+@media(min-width:801px) and (max-width:1099px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(min-width:1100px){.world h3{font-size:clamp(31px,2.7vw,41px)}}
+@media(max-width:800px){.pin[aria-label="Discover Wanderwren"] span{top:auto;bottom:104%}}
+.art{container-type:inline-size}
+.pin[aria-label="Discover Wanderwren"]::before{content:'';position:absolute;left:calc(50% - 3.2cqw);bottom:calc(50% - 2cqw);width:10.9cqw;height:10cqw}
+.pin[aria-label="Discover Wanderwren"] span{bottom:calc(50% + 8.6cqw)}
